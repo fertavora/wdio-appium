@@ -1,2 +1,1 @@
-# wdio-apppium
-Mobile Testing with WebdriverIO and Appium
+# Mobile Testing with WebdriverIO and Appium
