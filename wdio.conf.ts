@@ -57,8 +57,7 @@ export const config: WebdriverIO.Config = {
         platformName: 'Android',
         'appium:automationName': 'UiAutomator2',
         'appium:deviceName': 'emulator-5554',
-        'appium:appPackage': 'com.google.android.calculator',
-        'appium:appActivity': 'com.android.calculator2.Calculator',
+        'appium:app': 'Calculator_9.1+(867961630)_APKPure.apk',
         'appium:noReset': true,
     }],
 
